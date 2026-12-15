@@ -1,0 +1,18 @@
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 本工具运行时生成的改名日志（含本机路径，别上传）
+history/
+
+# 系统/编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
